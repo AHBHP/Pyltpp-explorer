@@ -12,7 +12,7 @@ PACKAGE_NAME = "pyltpp-explorer"
 PACKAGE_TITLE = "pyLTPP-Explorer"
 PACKAGE_VERSION = "1.0.0"
 RELEASE_YEAR = datetime.now().year
-DOI_CODE = "10.5281/zenodo.XXXXXXX"
+DOI_CODE = "10.5281/zenodo.24756662"
 GITHUB_URL = "https://github.com/AHBHP/Pyltpp-explorer"
 
 LTPP_STATES = {
