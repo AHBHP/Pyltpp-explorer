@@ -7,13 +7,13 @@ from datetime import datetime
 # ==============================================================================
 # 1. AUTHOR & PACKAGE METADATA (Replace with your details before publishing)
 # ==============================================================================
-AUTHOR_NAME = "Last Name, First Name"
+AUTHOR_NAME = "Hamidpour, Ahmadreza"
 PACKAGE_NAME = "pyltpp-explorer"
 PACKAGE_TITLE = "pyLTPP-Explorer"
 PACKAGE_VERSION = "1.0.0"
 RELEASE_YEAR = datetime.now().year
 DOI_CODE = "10.5281/zenodo.XXXXXXX"
-GITHUB_URL = "https://github.com/yourusername/pyltpp-explorer"
+GITHUB_URL = "https://github.com/AHBHP/Pyltpp-explorer"
 
 LTPP_STATES = {
     "06 - California": 6,
